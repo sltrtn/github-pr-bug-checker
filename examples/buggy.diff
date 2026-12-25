@@ -1,0 +1,10 @@
+diff --git a/checkout.py b/checkout.py
+index 1111111..2222222 100644
+--- a/checkout.py
++++ b/checkout.py
+@@ -1,4 +1,4 @@
+ def average_price(prices):
+     if not prices:
+         return 0
+-    return sum(prices) / len(prices)
++    return sum(prices) // len(prices)
